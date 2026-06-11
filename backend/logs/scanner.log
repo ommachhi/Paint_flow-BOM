@@ -1,0 +1,238 @@
+[2026-06-08T08:59:46.834Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T08:59:46.921Z] [INFO] [uploadSessionImage] Completed {"sessionId":"e3qgflku3fr","matched":false,"confidence":49}
+[2026-06-08T09:00:22.979Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T09:00:23.024Z] [INFO] [uploadSessionImage] Completed {"sessionId":"e3qgflku3fr","matched":false,"confidence":50}
+[2026-06-08T09:48:42.943Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T09:48:42.997Z] [INFO] [uploadSessionImage] Completed {"sessionId":"1q6lli87mmd","matched":false,"confidence":42}
+[2026-06-08T09:49:57.516Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T09:49:57.576Z] [INFO] [uploadSessionImage] Completed {"sessionId":"1q6lli87mmd","matched":false,"confidence":43}
+[2026-06-08T09:57:55.713Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T09:57:57.977Z] [INFO] [uploadSessionImage] Completed {"sessionId":"1q6lli87mmd","matched":false,"confidence":44}
+[2026-06-08T10:10:55.395Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:10:55.475Z] [INFO] [uploadSessionImage] Completed {"sessionId":"d9l5f16zjfh","matched":false,"confidence":46}
+[2026-06-08T10:23:57.681Z] [INFO] [recognizeProduct] JS Barcode Decoded {"decodedBarcode":"PNT000018"}
+[2026-06-08T10:24:57.200Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:24:57.224Z] [INFO] [uploadSessionImage] Completed {"sessionId":"d9l5f16zjfh","matched":false,"confidence":39}
+[2026-06-08T10:32:34.033Z] [INFO] [recognizeProduct] JS Barcode Decoded {"decodedBarcode":"PNT000018"}
+[2026-06-08T10:33:26.429Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:33:26.479Z] [INFO] [uploadSessionImage] Completed {"sessionId":"d9l5f16zjfh","matched":false,"confidence":48}
+[2026-06-08T10:34:37.129Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:34:37.228Z] [INFO] [uploadSessionImage] Completed {"sessionId":"d9l5f16zjfh","matched":false,"confidence":48}
+[2026-06-08T10:39:19.291Z] [INFO] [recognizeProduct] JS Barcode Decoded {"decodedBarcode":"PNT000018"}
+[2026-06-08T10:41:44.202Z] [INFO] [recognizeProduct] JS Barcode Decoded {"decodedBarcode":"PNT000018"}
+[2026-06-08T10:43:13.547Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000032","sessionId":"0rx2l3lgmzwh"}
+[2026-06-08T10:43:13.624Z] [INFO] Mongo Product Found {"productName":"Trucare Acrylic Emulsion","barcode":"PNT000032","timeTaken":21}
+[2026-06-08T10:44:02.635Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000014","sessionId":"0rx2l3lgmzwh"}
+[2026-06-08T10:44:02.661Z] [INFO] Mongo Product Found {"productName":"Extension Pole","barcode":"PNT000014","timeTaken":9}
+[2026-06-08T10:45:50.483Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:45:50.615Z] [INFO] [uploadSessionImage] Completed {"sessionId":"0rx2l3lgmzwh","matched":false,"confidence":50}
+[2026-06-08T10:46:20.267Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:46:20.642Z] [INFO] [uploadSessionImage] Completed {"sessionId":"0rx2l3lgmzwh","matched":false,"confidence":50}
+[2026-06-08T10:46:48.989Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:46:49.057Z] [INFO] [uploadSessionImage] Completed {"sessionId":"0rx2l3lgmzwh","matched":false,"confidence":49}
+[2026-06-08T10:47:21.865Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000037","sessionId":"0rx2l3lgmzwh"}
+[2026-06-08T10:47:21.979Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-08T10:47:22.151Z] [INFO] [uploadSessionImage] Completed {"sessionId":"0rx2l3lgmzwh","matched":false,"confidence":49}
+[2026-06-08T10:47:22.329Z] [INFO] Mongo Product Found {"productName":"Woodstck Wood Paint","barcode":"PNT000037","timeTaken":189}
+[2026-06-08T10:47:26.943Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000037","sessionId":"0rx2l3lgmzwh"}
+[2026-06-08T10:47:27.055Z] [INFO] Mongo Product Found {"productName":"Woodstck Wood Paint","barcode":"PNT000037","timeTaken":9}
+[2026-06-08T10:48:03.930Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000037","sessionId":"chhddq644en"}
+[2026-06-08T10:48:03.986Z] [INFO] Mongo Product Found {"productName":"Woodstck Wood Paint","barcode":"PNT000037","timeTaken":31}
+[2026-06-08T10:48:40.238Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000035","sessionId":"chhddq644en"}
+[2026-06-08T10:48:40.281Z] [INFO] Mongo Product Found {"productName":"Wall Putty","barcode":"PNT000035","timeTaken":16}
+[2026-06-08T10:57:23.684Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000014","sessionId":"akw30fs6xdd"}
+[2026-06-08T10:57:23.789Z] [INFO] Mongo Product Found {"productName":"Extension Pole","barcode":"PNT000014","timeTaken":6}
+[2026-06-08T11:07:22.160Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000037","sessionId":"akw30fs6xdd"}
+[2026-06-08T11:07:22.327Z] [INFO] Mongo Product Found {"productName":"Woodstck Wood Paint","barcode":"PNT000037","timeTaken":32}
+[2026-06-09T06:34:13.079Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T06:34:13.230Z] [INFO] [uploadSessionImage] Completed {"sessionId":"jukb5z2lzoj","matched":false,"confidence":50}
+[2026-06-09T06:34:37.800Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T06:34:37.828Z] [INFO] [uploadSessionImage] Completed {"sessionId":"jukb5z2lzoj","matched":false,"confidence":50}
+[2026-06-09T06:55:46.907Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T06:55:46.998Z] [INFO] [uploadSessionImage] Completed {"sessionId":"cel6igi0khc","matched":false,"confidence":33}
+[2026-06-09T06:56:11.087Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T06:56:11.129Z] [INFO] [uploadSessionImage] Completed {"sessionId":"cel6igi0khc","matched":false,"confidence":33}
+[2026-06-09T06:56:15.781Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"cel6igi0khc"}
+[2026-06-09T06:56:15.889Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":16}
+[2026-06-09T06:56:59.648Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000020","sessionId":"cel6igi0khc"}
+[2026-06-09T06:56:59.759Z] [INFO] Mongo Product Found {"productName":"Paint Scraper","barcode":"PNT000020","timeTaken":40}
+[2026-06-09T07:01:31.235Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"cel6igi0khc"}
+[2026-06-09T07:01:31.313Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":5}
+[2026-06-09T07:02:05.154Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"hsswnnyi4im"}
+[2026-06-09T07:02:05.170Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":5}
+[2026-06-09T07:02:40.103Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:02:40.155Z] [INFO] [uploadSessionImage] Completed {"sessionId":"hsswnnyi4im","matched":false,"confidence":50}
+[2026-06-09T07:03:02.820Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:03:02.965Z] [INFO] [uploadSessionImage] Completed {"sessionId":"hsswnnyi4im","matched":false,"confidence":50}
+[2026-06-09T07:03:30.409Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:03:30.434Z] [INFO] [uploadSessionImage] Completed {"sessionId":"hsswnnyi4im","matched":false,"confidence":50}
+[2026-06-09T07:03:48.233Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:03:48.253Z] [INFO] [uploadSessionImage] Completed {"sessionId":"hsswnnyi4im","matched":false,"confidence":50}
+[2026-06-09T07:08:34.572Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000019","sessionId":"xkvvyy8y6qe"}
+[2026-06-09T07:08:34.665Z] [INFO] Mongo Product Found {"productName":"Paint Roller Handle","barcode":"PNT000019","timeTaken":3}
+[2026-06-09T07:09:17.074Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"xkvvyy8y6qe"}
+[2026-06-09T07:09:17.138Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":35}
+[2026-06-09T07:11:10.821Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:11:10.925Z] [INFO] [uploadSessionImage] Completed {"sessionId":"xkvvyy8y6qe","matched":false,"confidence":48}
+[2026-06-09T07:11:39.625Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T07:11:39.675Z] [INFO] [uploadSessionImage] Completed {"sessionId":"xkvvyy8y6qe","matched":false,"confidence":48}
+[2026-06-09T07:13:16.845Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"yrdhf891rl"}
+[2026-06-09T07:13:16.936Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":9}
+[2026-06-09T07:13:35.528Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000020","sessionId":"yrdhf891rl"}
+[2026-06-09T07:13:35.552Z] [INFO] Mongo Product Found {"productName":"Paint Scraper","barcode":"PNT000020","timeTaken":8}
+[2026-06-09T07:14:07.095Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000019","sessionId":"yrdhf891rl"}
+[2026-06-09T07:14:07.116Z] [INFO] Mongo Product Found {"productName":"Paint Roller Handle","barcode":"PNT000019","timeTaken":8}
+[2026-06-09T07:20:42.187Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000010","sessionId":"shh8w64u4o"}
+[2026-06-09T07:20:42.274Z] [INFO] Mongo Product Found {"productName":"Acrylic Putty","barcode":"PNT000010","timeTaken":12}
+[2026-06-09T07:21:13.156Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000016","sessionId":"shh8w64u4o"}
+[2026-06-09T07:21:13.173Z] [INFO] Mongo Product Found {"productName":"Metaltscn Metal Paint","barcode":"PNT000016","timeTaken":6}
+[2026-06-09T08:42:03.195Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"6qlx2671tvf"}
+[2026-06-09T08:42:03.301Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":23}
+[2026-06-09T08:49:49.192Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"i0wt24xygb"}
+[2026-06-09T08:49:49.236Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":6}
+[2026-06-09T08:59:01.888Z] [INFO] [uploadSessionImage] JS Barcode Decoded {"decodedBarcode":"PNT000039","sessionId":"8b6zw37uyar"}
+[2026-06-09T08:59:01.939Z] [INFO] Mongo Product Found {"productName":"lifestyle earthborn","barcode":"PNT000039","timeTaken":7}
+[2026-06-09T09:14:21.196Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:14:21.302Z] [INFO] [uploadSessionImage] Completed {"sessionId":"p3pnspebnmk","matched":false,"confidence":50}
+[2026-06-09T09:14:45.918Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:14:46.001Z] [INFO] [uploadSessionImage] Completed {"sessionId":"p3pnspebnmk","matched":false,"confidence":50}
+[2026-06-09T09:15:08.906Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:15:08.952Z] [INFO] [uploadSessionImage] Completed {"sessionId":"p3pnspebnmk","matched":false,"confidence":49}
+[2026-06-09T09:15:36.066Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:15:36.816Z] [INFO] [uploadSessionImage] Completed {"sessionId":"p3pnspebnmk","matched":false,"confidence":49}
+[2026-06-09T09:18:39.334Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:18:39.430Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":50}
+[2026-06-09T09:19:03.141Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:19:03.164Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":50}
+[2026-06-09T09:25:49.517Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:25:49.682Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":48}
+[2026-06-09T09:26:23.959Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:26:24.374Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":48}
+[2026-06-09T09:27:03.257Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:27:04.025Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":44}
+[2026-06-09T09:27:13.045Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:27:13.115Z] [INFO] [uploadSessionImage] Completed {"sessionId":"8o55lc13z1h","matched":false,"confidence":44}
+[2026-06-09T09:34:08.730Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:34:09.247Z] [INFO] [uploadSessionImage] Completed {"sessionId":"xfg5jv8szh","matched":false,"confidence":48}
+[2026-06-09T09:34:18.609Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 10000ms exceeded"}
+[2026-06-09T09:34:18.623Z] [INFO] [uploadSessionImage] Completed {"sessionId":"xfg5jv8szh","matched":false,"confidence":48}
+[2026-06-09T09:45:03.343Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:45:03.445Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T09:45:46.870Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:45:47.107Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T09:47:16.956Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:47:17.027Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T09:47:17.064Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T09:47:17.067Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T10:02:51.958Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:02:52.041Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T10:03:07.297Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:03:07.421Z] [INFO] [uploadSessionImage] Completed {"sessionId":"ka7g2w02q7","matched":false,"confidence":50}
+[2026-06-09T10:14:11.151Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:14:11.208Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":50}
+[2026-06-09T10:15:38.905Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:15:38.979Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":50}
+[2026-06-09T10:27:45.596Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:27:45.666Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":50}
+[2026-06-09T10:28:23.090Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:28:23.141Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":49}
+[2026-06-09T10:28:54.089Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:28:54.141Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":50}
+[2026-06-09T10:37:57.815Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:37:57.937Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":49}
+[2026-06-09T10:38:10.690Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:38:10.751Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":49}
+[2026-06-09T10:43:21.322Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:43:21.397Z] [INFO] [uploadSessionImage] Completed {"sessionId":"her9irfxbud","matched":false,"confidence":50}
+[2026-06-09T10:55:11.870Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:55:11.941Z] [INFO] [uploadSessionImage] Completed {"sessionId":"rg0tbzne82b","matched":false,"confidence":49}
+[2026-06-09T10:55:49.541Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T10:55:49.657Z] [INFO] [uploadSessionImage] Completed {"sessionId":"rg0tbzne82b","matched":false,"confidence":50}
+[2026-06-09T11:05:58.067Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T11:05:58.167Z] [INFO] [uploadSessionImage] Completed {"sessionId":"jk334l8i3cs","matched":false,"confidence":47}
+[2026-06-09T17:15:40.541Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-09T17:15:40.688Z] [INFO] [uploadSessionImage] Completed {"sessionId":"s9pmdzvyqfm","matched":false,"confidence":49}
+[2026-06-09T17:51:08.623Z] [ERROR] [uploadSessionImage] generateEmbedding error {"error":"EMBEDDING_FAILED: Expected image (BMP, JPEG, PNG, or GIF), but got unsupported image type","sessionId":"75cql7sua5k"}
+[2026-06-09T17:59:46.595Z] [INFO] [getOCRResult] Local OCR Success {"brand":null,"size":null,"paintType":null,"finishType":null,"color":null,"rawText":"","overallConfidence":0}
+[2026-06-09T17:59:46.651Z] [INFO] [uploadSessionImage] Completed {"sessionId":"capbfq5lfnc","matched":false,"confidence":50}
+[2026-06-09T18:06:20.292Z] [INFO] [getOCRResult] Local OCR Success {"brand":null,"size":null,"paintType":null,"finishType":null,"color":null,"rawText":"","overallConfidence":0}
+[2026-06-09T18:06:20.380Z] [INFO] [uploadSessionImage] Completed {"sessionId":"00i5tepxvzkqt","matched":false,"confidence":50}
+[2026-06-09T18:12:44.147Z] [INFO] [getOCRResult] Local OCR Success {"brand":null,"size":null,"paintType":null,"finishType":null,"color":null,"rawText":"","overallConfidence":0}
+[2026-06-09T18:12:44.224Z] [INFO] [uploadSessionImage] Completed {"sessionId":"2gqkg4vttb9","matched":false,"confidence":50}
+[2026-06-09T18:29:22.468Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000011","sessionId":"aclvk97yjbj"}
+[2026-06-09T18:29:22.594Z] [INFO] Mongo Product Found {"productName":"Apox Exterior Emulsion","barcode":"PNT000011","timeTaken":6}
+[2026-06-09T18:29:54.303Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000008","sessionId":"aclvk97yjbj"}
+[2026-06-09T18:29:54.386Z] [INFO] Mongo Product Found {"productName":"Bucket","barcode":"PNT000008","timeTaken":31}
+[2026-06-09T18:45:58.687Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000007","sessionId":"aclvk97yjbj"}
+[2026-06-09T18:45:59.342Z] [INFO] Mongo Product Found {"productName":"Electric Mixer","barcode":"PNT000007","timeTaken":110}
+[2026-06-09T18:48:02.949Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T18:48:03.165Z] [INFO] [uploadSessionImage] Completed {"sessionId":"aclvk97yjbj","matched":false,"confidence":50}
+[2026-06-09T18:48:32.887Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T18:48:51.156Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000003","sessionId":"aclvk97yjbj"}
+[2026-06-09T18:48:51.594Z] [INFO] Mongo Product Found {"productName":"Measuring Tape","barcode":"PNT000003","timeTaken":75}
+[2026-06-09T18:49:05.156Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T18:49:05.345Z] [ERROR] [uploadSessionImage] Unhandled exception {"error":"No document found for query \"{ _id: new ObjectId('6a2858e5406efdee7d742df9') }\" on model \"ScannerSession\"","stack":"DocumentNotFoundError: No document found for query \"{ _id: new ObjectId('6a2858e5406efdee7d742df9') }\" on model \"ScannerSession\"\n    at E:\\New folder\\paintflow-ai\\backend\\node_modules\\mongoose\\lib\\model.js:540:17\n    at E:\\New folder\\paintflow-ai\\backend\\node_modules\\mongoose\\lib\\model.js:450:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"}
+[2026-06-09T18:57:06.688Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T18:57:07.602Z] [INFO] [uploadSessionImage] Completed {"sessionId":"zt8sfuylygm","matched":false,"confidence":50}
+[2026-06-09T18:57:43.115Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000040","sessionId":"zt8sfuylygm"}
+[2026-06-09T18:57:43.210Z] [INFO] Mongo Product Found {"productName":"new brush","barcode":"PNT000040","timeTaken":6}
+[2026-06-09T18:58:27.798Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000002","sessionId":"zt8sfuylygm"}
+[2026-06-09T18:58:27.832Z] [INFO] Mongo Product Found {"productName":"Sand Paper","barcode":"PNT000002","timeTaken":5}
+[2026-06-09T18:58:52.970Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000023","sessionId":"zt8sfuylygm"}
+[2026-06-09T18:58:52.986Z] [INFO] Mongo Product Found {"productName":"Putty Knife","barcode":"PNT000023","timeTaken":6}
+[2026-06-09T19:16:39.970Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000023","sessionId":"odj92w31sr"}
+[2026-06-09T19:16:40.123Z] [INFO] Mongo Product Found {"productName":"Putty Knife","barcode":"PNT000023","timeTaken":16}
+[2026-06-09T19:16:48.021Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T19:16:48.414Z] [INFO] [uploadSessionImage] Completed {"sessionId":"odj92w31sr","matched":false,"confidence":50}
+[2026-06-09T19:17:55.358Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T19:17:56.447Z] [INFO] [uploadSessionImage] Completed {"sessionId":"odj92w31sr","matched":false,"confidence":49}
+[2026-06-09T19:19:13.735Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000032","sessionId":"odj92w31sr"}
+[2026-06-09T19:19:13.864Z] [INFO] Mongo Product Found {"productName":"Trucare Acrylic Emulsion","barcode":"PNT000032","timeTaken":4}
+[2026-06-09T19:20:08.183Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T19:20:08.476Z] [INFO] [uploadSessionImage] Completed {"sessionId":"odj92w31sr","matched":false,"confidence":49}
+[2026-06-09T19:21:04.207Z] [INFO] [getOCRResult] Local OCR Success {"brand":null,"size":null,"paintType":"Enamel","finishType":null,"color":null,"rawText":"Scannerccntroller ts synthetic_ename @pasianpaints SYNTHETIC ENAMEL High Finlen Inuelc € Ertetlor 17 Glanuug ILar PNTODO030 sole Terminal Ports Closs","overallConfidence":72.8}
+[2026-06-09T19:21:04.349Z] [INFO] [uploadSessionImage] Completed {"sessionId":"odj92w31sr","matched":true,"confidence":100}
+[2026-06-09T19:22:13.744Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"timeout of 30000ms exceeded"}
+[2026-06-09T19:22:14.079Z] [INFO] [uploadSessionImage] Completed {"sessionId":"odj92w31sr","matched":false,"confidence":45}
+[2026-06-09T19:22:44.122Z] [INFO] [uploadSessionImage] Barcode Decoded {"decodedBarcode":"PNT000034","sessionId":"odj92w31sr"}
+[2026-06-09T19:22:44.270Z] [INFO] Mongo Product Found {"productName":"Wall Primer","barcode":"PNT000034","timeTaken":6}
+[2026-06-10T05:32:02.553Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:32:04.857Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:32:04.987Z] [INFO] [uploadSessionImage] Completed {"sessionId":"5refa9ylben","matched":false,"confidence":50}
+[2026-06-10T05:32:48.686Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:32:48.901Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:32:48.936Z] [INFO] [uploadSessionImage] Completed {"sessionId":"5refa9ylben","matched":false,"confidence":50}
+[2026-06-10T05:34:32.533Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:34:32.870Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:34:32.984Z] [INFO] [uploadSessionImage] Completed {"sessionId":"5refa9ylben","matched":false,"confidence":50}
+[2026-06-10T05:35:00.655Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:37:26.450Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:37:27.246Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:37:27.297Z] [INFO] [uploadSessionImage] Completed {"sessionId":"9bgzuppycgc","matched":false,"confidence":47}
+[2026-06-10T05:38:16.096Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:38:16.318Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:38:16.352Z] [INFO] [uploadSessionImage] Completed {"sessionId":"9bgzuppycgc","matched":false,"confidence":29}
+[2026-06-10T05:39:30.909Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:39:32.092Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:39:32.229Z] [INFO] [uploadSessionImage] Completed {"sessionId":"9bgzuppycgc","matched":false,"confidence":50}
+[2026-06-10T05:46:30.408Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:46:31.126Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:46:31.162Z] [INFO] [uploadSessionImage] Completed {"sessionId":"9bgzuppycgc","matched":false,"confidence":47}
+[2026-06-10T05:49:42.477Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:49:43.827Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:49:43.876Z] [INFO] [uploadSessionImage] Completed {"sessionId":"6m34jdal224","matched":false,"confidence":50}
+[2026-06-10T05:50:15.108Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:50:15.294Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:50:15.322Z] [INFO] [uploadSessionImage] Completed {"sessionId":"6m34jdal224","matched":false,"confidence":48}
+[2026-06-10T05:50:44.995Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:50:45.179Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:50:45.207Z] [INFO] [uploadSessionImage] Completed {"sessionId":"6m34jdal224","matched":false,"confidence":49}
+[2026-06-10T05:51:48.500Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:51:48.679Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:51:48.702Z] [INFO] [uploadSessionImage] Completed {"sessionId":"a0ps83aa2gu","matched":false,"confidence":45}
+[2026-06-10T05:53:45.699Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:53:45.866Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T05:53:45.896Z] [INFO] [uploadSessionImage] Completed {"sessionId":"03p6gr3s85m4","matched":false,"confidence":48}
+[2026-06-10T06:13:55.831Z] [ERROR] [getPythonBarcode] failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T06:13:57.508Z] [ERROR] [getOCRResult] OCR request failed or timed out {"error":"connect ECONNREFUSED 127.0.0.1:8000"}
+[2026-06-10T06:13:57.546Z] [INFO] [uploadSessionImage] Completed {"sessionId":"xtppw3fbex","matched":false,"confidence":50}
